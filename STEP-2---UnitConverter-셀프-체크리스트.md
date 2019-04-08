@@ -1,6 +1,7 @@
 
 체크리스트 
-_written in 04/05. Fri
+
+_written in 04/05. Fri_
 
 ### 다음과 같은 항목들을 충분히 경험했는지 돌아보고 체크하세요. 
 - Command Line Tool 템플릿으로 프로젝트 시작하기

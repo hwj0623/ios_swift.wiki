@@ -1,5 +1,6 @@
 ### 레퍼런스 
-[원문 출처 : Java - Library vs Framework](https://www.programcreek.com/wp-content/uploads/2011/09/framework-vs-library.png)
+[원문 출처 : Java - Library vs Framework](https://www.programcreek.com/2011/09/what-is-the-difference-between-a-java-library-and-a-framework/)
+
 [Martin Fowler - Inversion of Control Containers and the Dependency Injection pattern ](https://martinfowler.com/articles/injection.html)
 
 ***

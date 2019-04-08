@@ -9,6 +9,7 @@ inflearn강좌 및 [yagom의 스위프트 문법 블로그](https://yagom.github
 
 # swift Documentation
 [공식문서](https://developer.apple.com/documentation/)
+[swift 공식문서](https://swift.org/blog/)
 
 [한글화문서](http://seoh.github.io/Swift-Korean/)
 

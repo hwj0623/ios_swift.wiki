@@ -1,2 +1,19 @@
 [ 출처 - Minjun iOS, iOS에서 프레임워크와 라이브러리의 차이점을 알아보자! ](https://devmjun.github.io/archive/FrameworkVsLibrary)
-[ 원문 출처 ](http://www.knowstack.com/framework-vs-library-cocoa-ios/)
+
+[ 원문 출처 - Framework vs Library(Static & Shared) in Cocoa/OSX, Cocoa Touch/iOS ](http://www.knowstack.com/framework-vs-library-cocoa-ios/)
+
+# 요약
+- 라이브러리와 프레임워크의 차이에 대한 서술은 Java의 그것과 다르지 않다.
+- 결국 제어의 흐름의 소유를 개발자(혹은 api caller)가 쥐고 있느냐, 프레임워크가 소유하고 있는가에 따라 구분할 수 있겠다.
+
+# Library 
+- 프로그램이 연결할 수 있는 패키징된 파일들의 모음
+- `정적 라이브러리`와 `공유 라이브러리`로 나뉜다.
+
+`정적 라이브러리(Static Library)`
+- 주된(main) 실행파일의 코드에 패킹되어 있음
+
+`공유 라이브러리(Shared Library)`
+- 링커(The linker)는 단지 `라이브러리의 참조만 저장`한다. 
+- 그 자체는 주된(main) 실행파일에 패키징 되어 있지 않다.
+## 

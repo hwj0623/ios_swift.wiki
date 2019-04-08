@@ -4,9 +4,11 @@
 
 # swift 문법
 ### 참고자료
-yagom의 스위프트 문법 inflearn 및 [블로그](https://yagom.github.io/swift_basic)
+inflearn강좌 및 [yagom의 스위프트 문법 블로그](https://yagom.github.io/swift_basic)
+[swift 자료구조](https://the-brain-of-sic2.tistory.com/63)
 
 # swift Documentation
-
+[문서](https://developer.apple.com/documentation/)
 # swift Compiler 
 - LLDB 컴파일러
+- [a-brief-overview-of-swift-compiler](https://medium.com/xcblog/a-brief-overview-of-swift-compiler-7af0bd684718)

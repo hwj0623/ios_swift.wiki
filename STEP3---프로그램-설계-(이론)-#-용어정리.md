@@ -1,5 +1,5 @@
 # 1.컴퓨터(Computer)
-    정의 : 프로그래밍을 통해 일련의 "논리/수학적 연산을 자동으로 처리하기 위한 장치"
+    정의 : 프로그래밍을 통해 일련의 "논리/수학적 연산을 자동으로 처리하기 위한 장치" 
     구성 : 일반적으로 컴퓨터는
           1) 하드웨어, 
           2) OS (메인 소프트웨어; 시스템 소프트웨어로 컴퓨터 하드웨어와 소프트웨어 자원을 관리하여 프로그램에게 공통의 서비스를 제공한다),
@@ -122,7 +122,7 @@ cf. 절차지향 프로그래밍이라는 말은 존재하지 않는다.
 ## 객체지향(Object Oriented) Programming
 
 
-[[프로그래밍 패러다임]순차적(비구조적),절차적(구조적),객체지향적 프로그래밍](https://kamang-it.tistory.com/entry/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D-%ED%8C%A8%EB%9F%AC%EB%8B%A4%EC%9E%84%EC%88%9C%EC%B0%A8%EC%A0%81%EB%B9%84%EA%B5%AC%EC%A1%B0%EC%A0%81%EC%A0%88%EC%B0%A8%EC%A0%81%EA%B5%AC%EC%A1%B0%EC%A0%81%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5%EC%A0%81-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D)
+[출처 -[프로그래밍 패러다임]순차적(비구조적),절차적(구조적),객체지향적 프로그래밍](https://kamang-it.tistory.com/entry/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D-%ED%8C%A8%EB%9F%AC%EB%8B%A4%EC%9E%84%EC%88%9C%EC%B0%A8%EC%A0%81%EB%B9%84%EA%B5%AC%EC%A1%B0%EC%A0%81%EC%A0%88%EC%B0%A8%EC%A0%81%EA%B5%AC%EC%A1%B0%EC%A0%81%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5%EC%A0%81-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D)
 
 ***  
 
@@ -140,22 +140,24 @@ cf. 절차지향 프로그래밍이라는 말은 존재하지 않는다.
 
 
 ### reference 
-- [추상화 - 정보통신기술용어해설](http://www.ktword.co.kr/abbr_view.php?m_temp1=3026)
-- [프로그래밍과 추상화에 대해 ](https://black7375.tistory.com/6)
+- [출처 - 추상화 - 정보통신기술용어해설](http://www.ktword.co.kr/abbr_view.php?m_temp1=3026)
+- [출처 - 프로그래밍과 추상화에 대해 ](https://black7375.tistory.com/6)
 
 # 일반화(Generalization)
 ![일반화 예](https://sourcemaking.com/files/sm/images/uml/img_120.jpg)
+- 출처 : https://sourcemaking.com
 
 ** Generalization **
 
      2개 이상의 클래스들로부터 공통적인 특징(Shared characteristics)들을 추출하고, 그것들을 일반화된 상위 클래스로 결합하는 과정. 
      공통적인 특징(Shared characteristics)은 속성(attributes), 연관(associations), 혹은 메서드(methods)가 될 수 있다.
 ### reference
-[Generalization, Specialization, and Inheritance](https://sourcemaking.com/uml/modeling-it-systems/structural-view/generalization-specialization-and-inheritance)
+[출처 - Generalization, Specialization, and Inheritance](https://sourcemaking.com/uml/modeling-it-systems/structural-view/generalization-specialization-and-inheritance)
 
 ***
 # 함수(Function)
 ![함수 이미지](https://img1.daumcdn.net/thumb/R1920x0/?scode=mtistory&fname=http%3A%2F%2Fcfile4.uf.tistory.com%2Fimage%2F99092A365A66E589178F4E)
+- 이미지 출처 : https://img1.daumcdn.net
 
 ### Parameter vs Argument
     Parameter(매개변수)와 Argument(인자)를 헷갈리는 사람이 많다.

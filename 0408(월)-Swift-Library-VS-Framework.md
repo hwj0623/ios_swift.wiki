@@ -17,6 +17,7 @@
 - 프로그램이 연결할 수 있는 패키징된 파일들의 모음
 - `정적 라이브러리`와 `공유 라이브러리`로 나뉜다.
 - UIKit 등 Swift Framework 내에 존재하는 대상들을 라이브러리라고 일컫지는 않는다.
+  - cf. WinOS의 DLL(Dynamic Load Library)는 동적으로 링크시에 참고하는 외부 라이브러리를 일컬음
 
 `정적 라이브러리(Static Library)`
 - 주된(main) 실행파일의 코드에 패킹되어 있음

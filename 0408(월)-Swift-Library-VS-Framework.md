@@ -5,7 +5,13 @@
 # 요약
 - 라이브러리와 프레임워크의 차이에 대한 서술은 Java의 그것과 다르지 않다.
 - 결국 제어의 흐름의 소유를 개발자(혹은 api caller)가 쥐고 있느냐, 프레임워크가 소유하고 있는가에 따라 구분할 수 있겠다.
-
+- 비유를 하자면 다음과 같다.
+```text
+- 국가 : 프레임워크
+- 회사 : Application
+- 퀵 서비스, 회계, 구청, 세무서, 소방서, 우체국 .. : API
+- 회사 내 직원 : Library
+```
 # Library 
 - 프로그램이 연결할 수 있는 패키징된 파일들의 모음
 - `정적 라이브러리`와 `공유 라이브러리`로 나뉜다.
@@ -16,4 +22,7 @@
 `공유 라이브러리(Shared Library)`
 - 링커(The linker)는 단지 `라이브러리의 참조만 저장`한다. 
 - 그 자체는 주된(main) 실행파일에 패키징 되어 있지 않다.
-## 
+
+# Framework
+- Libraries only has executable code. A framework is a bundle (Directory structure) that contains shared libraries as well as sub directories of headers and other resources
+

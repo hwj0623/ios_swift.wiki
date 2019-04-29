@@ -28,4 +28,5 @@
 
 # Framework
 - Libraries only has executable code. A framework is a bundle (Directory structure) that contains shared libraries as well as sub directories of headers and other resources
+- 어떤 환경 내에서 Application이 자생적으로 동작할 수 있도록 하는 기반(infra)의 개념에 가깝다.
 
